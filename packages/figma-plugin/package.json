@@ -54,8 +54,8 @@
   "devDependencies": {
     "@andrsrxn/ts-config": "workspace:*",
     "@create-figma-plugin/tsconfig": "4.0.3",
-    "@types/node": "24.19.2",
-    "@figma/plugin-typings": "1.142.0",
+    "@types/node": "24.19.5",
+    "@figma/plugin-typings": "1.143.0",
     "typescript": "5.9.3"
   }
 }
