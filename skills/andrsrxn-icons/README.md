@@ -21,42 +21,6 @@ This skill provides instructions for AI agents working with `@andrsrxn/icons` in
 
 ---
 
-## Installation and usage
-
-To install this skill for your AI coding assistant:
-
-### CLI installation (recommended)
-
-Run the following command in your project root:
-
-```bash
-# pnpm
-pnpm dlx skills add andrsrxn/icons --skill andrsrxn-icons
-
-# npm
-npx skills add andrsrxn/icons --skill andrsrxn-icons
-
-# yarn
-yarn dlx skills add andrsrxn/icons --skill andrsrxn-icons
-
-# bun
-bunx skills add andrsrxn/icons --skill andrsrxn-icons
-```
-
-### Manual installation
-
-Copy the `skills/andrsrxn-icons` directory into your project's `.agents/skills/` directory:
-
-```bash
-.agents/
-└── skills/
-    └── andrsrxn-icons/
-        ├── README.md
-        └── SKILL.md
-```
-
----
-
 ## License
 
 [MIT License](https://github.com/andrsrxn/icons/blob/main/packages/icons/LICENSE) - Copyright 2026 Andrés Raxón (andrsrxn).
